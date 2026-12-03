@@ -17,10 +17,6 @@ export default defineConfig({
     port: 3000,
     strictPort: true,
   },
-  devtools: {
-    // Cette option limite les DevTools au serveur de développement.
-    apply: 'serve',
-  },
   // Les plugins sont des extensions exécutées par Vite : React traite le JSX et
   // le plugin Tailwind transforme les styles utilitaires importés par l'application.
   plugins: [react(), tailwindcss()],
