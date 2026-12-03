@@ -1,0 +1,24 @@
+/* CSS règle l'apparence des éléments HTML. Ces règles touchent tout le document,
+   contrairement aux classes locales que l'on met sur un élément JSX. */
+*,
+*::before,
+*::after {
+	/* Inclure bordure et marge intérieure dans la taille calculée, comme une règle
+	   commune appliquée à tous les éléments et à leurs pseudo-éléments. */
+	box-sizing: border-box;
+}
+
+/* La virgule signifie « appliquer la même règle à chacun de ces sélecteurs ».
+   #root vise l'élément qui reçoit React ; html et body sont les conteneurs de la page. */
+html,
+body,
+#root {
+	/* min-height fixe une hauteur minimale ; margin: 0 retire la marge navigateur par défaut. */
+	min-height: 100%;
+	margin: 0;
+}
+
+body {
+	/* Empêche la page de devenir plus étroite que 320 pixels. */
+	min-width: 320px;
+}
