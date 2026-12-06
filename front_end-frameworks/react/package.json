@@ -9,10 +9,9 @@
     "lint": "eslint .",
     "fix": "eslint . --fix",
     "preview": "vite preview",
-    "deploy": "npm run build && gh-pages -d dist -e front_end-frameworks/react"
+    "deploy": "npm run build && gh-pages -d dist"
   },
   "dependencies": {
-    "bootstrap": "^5.3.9",
     "bootstrap-icons": "^1.13.1",
     "lucide-react": "^1.85.0",
     "react": "^19.3.1",
@@ -30,8 +29,10 @@
     "eslint": "^10.0.1",
     "eslint-plugin-react-hooks": "^7.1.1",
     "eslint-plugin-react-refresh": "^0.5.8",
-    "globals": "^17.14.0",
     "gh-pages": "^6.3.0",
+    "globals": "^17.14.0",
+    "prettier": "^3.10.2",
+    "prettier-plugin-tailwindcss": "^0.8.1",
     "tailwindcss": "^4.3.5",
     "vite": "^8.4.0"
   }

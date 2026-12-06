@@ -2,7 +2,6 @@ import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 // Les imports CSS jouent le rôle de chargement de modules : Tailwind fournit des
 // classes utilitaires, global.css les règles communes, Bootstrap Icons sa police.
-import './index.css'
 import './global.css'
 import 'bootstrap-icons/font/bootstrap-icons.css'
 import App from './App.jsx'
