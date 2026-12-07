@@ -7,4 +7,10 @@ export default defineConfig([
   globalIgnores(["dist/**"]),
   { files: ["**/*.{js,mjs,cjs,vue}"], plugins: { js }, extends: ["js/recommended"], languageOptions: { globals: globals.browser } },
   { files: ["**/*.{js,mjs,cjs,vue}"], extends: [pluginVue.configs["flat/essential"]] },
+  {
+    files: ["src/components/**/*.vue"],
+    rules: {
+      "vue/multi-word-component-names": ["error", { ignores: ["About", "Brand", "Button", "Contact", "Features", "Footer", "Header", "Hero", "Insights"] }],
+    },
+  },
 ]);
