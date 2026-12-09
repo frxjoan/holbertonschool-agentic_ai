@@ -194,8 +194,17 @@ The purpose of AI assistance is to improve productivity while
 maintaining an understanding of the generated code and the
 framework's underlying mechanisms.
 
-All sections have been tested and validated with npm run dev.
-On my point of view, Vue is easier to understand reading the code, its syntax is clearer than the react's one.
+All sections were tested using `npm run dev`.
+
+From my perspective, Vue code is easier to read and understand than React code. The separation between JavaScript logic and HTML-based templates makes the structure of each component clearer to me.
+
+At the beginning of the migration, I tried to implement SocialLink.vue on my own. However, I was still unfamiliar with Vue's syntax and mistakenly used a JSX return statement inside the Vue template.
+
+With the help of AI-assisted tools, I identified and corrected my mistakes, particularly those related to template syntax and dynamic attribute binding. This helped me understand the difference between React's JSX approach and Vue's separation of JavaScript logic and HTML-based templates.
+
+Throughout the migration, I used AI not only to generate code but also as a learning tool. I analyzed the proposed implementations, tested each component individually, answered technical questions, and completed quizzes to assess my understanding.
+
+This approach allowed me to improve my understanding of component architecture, reactivity, state management, and communication between components rather than simply translating React syntax into Vue syntax.
 
 ## Conclusion
 
