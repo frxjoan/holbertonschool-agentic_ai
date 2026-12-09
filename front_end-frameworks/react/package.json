@@ -9,7 +9,7 @@
     "lint": "eslint .",
     "fix": "eslint . --fix",
     "preview": "vite preview",
-    "deploy": "npm run build && gh-pages -d dist"
+    "deploy": "npm run build && gh-pages -d dist -e front_end-frameworks/react"
   },
   "dependencies": {
     "bootstrap-icons": "^1.13.1",
