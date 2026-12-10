@@ -7,7 +7,8 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "deploy": "npm run build && gh-pages -d dist -e front_end-frameworks/svelte"
+    "deploy": "npm run build && gh-pages -d dist -e front_end-frameworks/svelte",
+    "lint": "eslint ."
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
@@ -16,6 +17,7 @@
     "@vitejs/devtools-rolldown": "^0.8.3",
     "@vitejs/devtools-vite": "^0.8.3",
     "eslint": "^10.16.0",
+    "eslint-plugin-svelte": "^3.24.1",
     "globals": "^17.15.0",
     "svelte": "^5.59.1",
     "vite": "^8.4.0"
